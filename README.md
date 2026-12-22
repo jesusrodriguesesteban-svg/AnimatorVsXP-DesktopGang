@@ -1,3 +1,5 @@
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/0db9bc6d-647a-4225-aa68-ffb127a57570" />
+
 # Alan Becker Gang on Windows XP / Gangue do Alan Becker no Windows XP
 
 🇬🇧 **English:** The 5 Alan Becker stickmen walking on your Windows taskbar. If you annoy them twice in a row, they enter Total Fury mode for 30 seconds, drawing on the screen, breaking and throwing open windows, and flinging your mouse cursor away.
